@@ -1,6 +1,8 @@
 # PlotIN  
 A fast, minimalist, and portable tool for scientific plotting.
 
+**Official website:** [PlotIN](https://nicknsts.github.io/PlotIN/)
+
 PlotIN transforms pasted tabular data into clean, publication-ready plots with almost zero effort.  
 Designed for engineers, researchers, and students who want **instant high-quality figures** without setup, installation or scripting.
 
