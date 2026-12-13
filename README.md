@@ -1,20 +1,26 @@
+<h1 align="center">
+  <img src="assets/plotin-wordmark.svg" alt="PlotIN™" width="280" />
+</h1>
+
+<p align="center"><strong>Scientific &amp; engineering plotting</strong></p>
+
 <p align="center">
-  <img src="assets/PlotIN.png" alt="PlotIN logo" width="96" />
+  <a href="https://plotin.science/">Official website</a> ·
+  <a href="https://github.com/nicknsts/PlotIN/releases/latest">Download</a> ·
+  <a href="https://plotin.science/guide">User guide</a>
 </p>
 
-# PlotIN™
+PlotIN™ is a desktop application for creating publication-ready figures from pasted tabular data, without scripting or complex configuration.
 
-**Scientific & engineering plotting**
+<p align="center"><strong>Copy → Paste → Preview → Adjust → Export</strong></p>
 
-PlotIN is a desktop application for creating publication-ready figures from pasted tabular data, without scripting or complex configuration.
+## Releases and support
 
-Copy → Paste → Preview → Adjust → Export
+The current published release is [v1.0 (Student Edition)](https://github.com/nicknsts/PlotIN/releases/tag/1.0), available for Windows and macOS.
 
-- **[Official website](https://plotin.science/)**
-- **[Download for Windows and macOS](https://github.com/nicknsts/PlotIN/releases/latest)**
-- [All releases](https://github.com/nicknsts/PlotIN/releases)
-- [User guide](https://plotin.science/guide)
-- [Feedback and support](https://github.com/nicknsts/PlotIN/issues/new/choose)
+[Release history](https://github.com/nicknsts/PlotIN/releases) · [Feedback and support](https://github.com/nicknsts/PlotIN/issues/new/choose)
+
+---
 
 This repository provides official application releases, release notes and public issue tracking. PlotIN is proprietary software; its application source code is not publicly available.
 
