@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/PlotIN.png" alt="PlotIN logo" width="96" />
+</p>
+
 # PlotIN™
 
 **Scientific & engineering plotting**
