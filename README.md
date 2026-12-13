@@ -24,4 +24,6 @@ The current published release is [v1.0 (Student Edition)](https://github.com/nic
 
 This repository provides official application releases, release notes and public issue tracking. PlotIN is proprietary software; its application source code is not publicly available.
 
+PlotIN™ and the PlotIN logo are trademarks of Ion Nastas.
+
 Copyright © 2025–2026 Ion Nastas. All rights reserved.
