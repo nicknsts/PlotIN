@@ -1,5 +1,5 @@
 name: Bug report
-description: Report unexpected behavior in PlotIN.
+description: Report unexpected behavior in PlotIN™.
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -10,13 +10,14 @@ body:
     id: version
     attributes:
       label: PlotIN version
+      placeholder: e.g. 1.0
     validations:
       required: true
   - type: input
     id: os
     attributes:
       label: Operating system
-      placeholder: Windows 11 x64 or macOS version and processor
+      placeholder: e.g. Windows 11 (x64) or macOS 26 (Apple silicon)
     validations:
       required: true
   - type: textarea
