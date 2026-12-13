@@ -1,11 +1,11 @@
 name: Support request
-description: Ask a question about using PlotIN.
+description: Ask a question about using PlotIN™.
 title: "[Support] "
 labels: ["support"]
 body:
   - type: markdown
     attributes:
-      value: Check the [user guide](https://plotin.science/guide) first. Issues are public; do not include personal or confidential data.
+      value: See the [user guide](https://plotin.science/guide) for help. Issues are public. Do not include personal, confidential or proprietary data.
   - type: textarea
     id: question
     attributes:
@@ -17,7 +17,9 @@ body:
     id: version
     attributes:
       label: PlotIN version
+      placeholder: e.g. 1.0
   - type: input
     id: os
     attributes:
       label: Operating system
+      placeholder: e.g. Windows 11 (x64) or macOS 26 (Apple silicon)
