@@ -1,5 +1,7 @@
 # PlotIN – User Guide
 
+> **Latest documentation:** Visit the [official PlotIN™ User Guide](https://plotin.science/guide) for the current documentation.
+
 ## 1. Introduction
 PlotIN is a minimalist, fast, and academically oriented plotting tool designed for scientific and engineering workflows.  
 It converts pasted tabular data into clean, publication-ready scientific figures with very little effort.
