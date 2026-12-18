@@ -5,7 +5,7 @@ labels: ["support"]
 body:
   - type: markdown
     attributes:
-      value: See the [user guide](https://plotin.science/guide) for help. Issues are public. Do not include personal, confidential or proprietary data.
+      value: See the [user guide](https://plotin.science/guide) for help. Issues are public. Do not include personal, confidential or proprietary data. Report security vulnerabilities privately as described in the [security policy](https://github.com/nicknsts/PlotIN/security/policy).
   - type: textarea
     id: question
     attributes:
@@ -17,7 +17,7 @@ body:
     id: version
     attributes:
       label: PlotIN version
-      placeholder: e.g. 1.0
+      placeholder: Enter the version shown in Help > About
   - type: input
     id: os
     attributes:

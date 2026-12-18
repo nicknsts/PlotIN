@@ -6,3 +6,6 @@ contact_links:
   - name: User guide
     url: https://plotin.science/guide
     about: Read the official PlotIN™ documentation.
+  - name: Security vulnerability
+    url: https://github.com/nicknsts/PlotIN/security/policy
+    about: Report suspected security vulnerabilities privately.
