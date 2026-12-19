@@ -16,7 +16,7 @@ PlotIN™ is a desktop application for creating publication-ready figures from p
 
 ## Releases and support
 
-The current published release is [v1.0 (Student Edition)](https://github.com/nicknsts/PlotIN/releases/tag/1.0), available for Windows and macOS.
+The current published release is [PlotIN™ Free 2.80](https://github.com/nicknsts/PlotIN/releases/tag/2.80), available for Windows (x64) and macOS (Apple Silicon).
 
 [Release history](https://github.com/nicknsts/PlotIN/releases) · [Feedback and support](https://github.com/nicknsts/PlotIN/issues/new/choose) · [Security policy](SECURITY.md)
 
